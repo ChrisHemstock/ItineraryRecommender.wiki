@@ -1,0 +1,13 @@
+Welcome to the ItineraryRecommender wiki!
+
+### BUILD:
+1. Download XXAMP or another server solution of your choice: [https://www.apachefriends.org/download.html]
+2. Create a phpmyadmin account and create a data base using the .sql file under resources.
+3. Ensure your servers are running and interacting correctly with your database, you will likely need to customize your configuration.
+4. Clone this repository using the command: $ git clone https://github.com/ChrisHemstock/ItineraryRecommender
+
+### RUN:
+Go to localhost:8080 (or however you configured) and route to the project path!
+
+### TEST:
+Utilize selenium and unit testing. 
