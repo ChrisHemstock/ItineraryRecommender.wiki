@@ -13,9 +13,9 @@ Go to localhost:8080 (or however you configured) and route to the project path!
 Utilize selenium and unit testing. 
 
 #### Unit Testing
-#####Set up before you can run:
+Set up before you can run:
 1. Run `$ composer require phpunit/phpunit` in the project directory.
 2. Run `$ composer dump-autoload -o`
 
-#####Run Tests
+Run Tests
 `$ ./vendor/bin/phpunit`
