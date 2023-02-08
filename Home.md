@@ -17,5 +17,5 @@ Set up before you can run:
 1. Run `$ composer require phpunit/phpunit` in the project directory.
 2. Run `$ composer dump-autoload -o`
 
-Run Tests
-`$ ./vendor/bin/phpunit`
+Run Tests:
+1. `$ ./vendor/bin/phpunit`
