@@ -14,7 +14,7 @@ Utilize selenium and unit testing.
 
 #### Unit Testing
 Set up before you can run:
-1. Run `$ composer require phpunit/phpunit` in the project directory.
+1. Run `$ composer require --dev phpunit/phpunit` in the project directory.
 2. Run `$ composer dump-autoload -o`
 
 Run Tests:
