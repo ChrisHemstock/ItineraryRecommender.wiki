@@ -23,4 +23,4 @@ JS:
 
 Run Tests:
 1. `$ ./vendor/bin/phpunit` for php tests
-2. `$ npm test`
+2. `$ npm test` for java script tests
