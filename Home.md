@@ -14,8 +14,12 @@ Utilize selenium and unit testing.
 
 #### Unit Testing
 Set up before you can run:
+Php:
 1. Run `$ composer require --dev phpunit/phpunit` in the project directory.
 2. Run `$ composer dump-autoload -o`
+JS:
+1. Run `$ npm i --save-dev jest`
 
 Run Tests:
-1. `$ ./vendor/bin/phpunit`
+1. `$ ./vendor/bin/phpunit` for php tests
+2. `$ npm test`
