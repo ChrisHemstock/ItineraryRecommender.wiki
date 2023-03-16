@@ -2,7 +2,7 @@ Welcome to the ItineraryRecommender wiki!
 
 ### BUILD:
 1. Download XXAMP or another server solution of your choice: [https://www.apachefriends.org/download.html]
-2. Create a phpmyadmin account and create a data base using the db.sql file under resources.
+2. Create a phpmyadmin account and create a data base using the db.sql file under app/resources.
 3. Ensure your servers are running and interacting correctly with your database, you will likely need to customize your configuration.
 4. Clone this repository using the command: $ git clone https://github.com/ChrisHemstock/ItineraryRecommender
 5. You may need to also download composer and install the required packages.
@@ -18,6 +18,7 @@ Set up before you can run:
 Php:
 1. Run `$ composer require --dev phpunit/phpunit` in the project directory.
 2. Run `$ composer dump-autoload -o`
+3. You will also need to create a new database with the triprecommendertest.sql file in app/resources.
 JS:
 1. Run `$ npm i --save-dev jest`
 
