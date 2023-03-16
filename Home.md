@@ -15,10 +15,12 @@ Utilize selenium and unit testing.
 
 #### Unit Testing
 Set up before you can run:
+
 Php:
 1. Run `$ composer require --dev phpunit/phpunit` in the project directory.
 2. Run `$ composer dump-autoload -o`
 3. You will also need to create a new database with the triprecommendertest.sql file in app/resources.
+
 JS:
 1. Run `$ npm i --save-dev jest`
 
